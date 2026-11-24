@@ -105,3 +105,20 @@ body {
 .btn-contact:hover {
   background: #005a3c;
 }
+
+/* Botón de ejemplos */
+.btn-ejemplos {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: #3e4ee6;
+  color: #fff !important;
+  text-decoration: none !important;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-ejemplos:hover {
+  background: #005a3c;
+}
